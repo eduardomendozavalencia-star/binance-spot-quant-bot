@@ -1,0 +1,20 @@
+# 1. Credenciales y llaves (¡Totalmente prohibido subir!)
+.env
+config.py
+
+# 2. Tu propiedad intelectual (Las estrategias secretas y el núcleo)
+strategy.py
+strategy_scalping.py
+executor.py
+instrucciones.md
+
+# 3. Datos locales y bitácoras de operaciones
+*.csv
+*.json
+last_known_ip.txt
+reporte_rendimiento.png
+
+# 4. Basura del sistema y temporales de Python
+__pycache__/
+*.pyc
+.DS_Store
